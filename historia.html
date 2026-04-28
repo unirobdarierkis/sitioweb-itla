@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no"/> <!--Esto hace que mi pagina sea respondiva, osea, que se adapte a dispositivos moviles y pc-->
+  <title>Instituto Tecnológico de las Américas ITLA</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hero_area"> <!--Es mi contenedor para el banner y el menu principal-->
+    <header class="header_section"> <!--Para la cabecera de la pagina-->
+      <div class="container-fluid h-100 px-0">
+        <nav class="navbar navbar-expand-lg align-items-center custom_nav-container navbar-dark" style="background-color: #002870"> <!--Esto es para el navegador de mi barra superior-->
+
+          <a class="navbar-brand" href="index.html"> <!--Aqui se guarda el logo de la pagina-->
+            <span>
+              <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional"/>
+            </span>
+          </a>
+
+          <div class="navbar-collapse d-flex align-items-center">
+            <div class="custom_menu-btn ms-auto">
+              <button onclick="openNav()"> <!--Este es el boton de navegacion-->
+                <span class="s-1"></span> <!--Rayita numero 1-->
+                <span class="s-2"></span> <!--Rayita numero 2-->
+                <span class="s-3"></span> <!--Rayita numero 3-->                </button>
+            </div>
+
+            <div id="navegacion" class="overlay"> <!--Esto es lo que hace que se me abra una ventanita nueva con mi menu-->
+              <div class="overlay-content">
+                <a href="index.html">Inicio</a>
+
+                <button class="submenu-toggle">Sobre ITLA ▸</button>
+                <div class="submenu">
+                  <a href="quienessomos.html">Quines Somos</a>
+                  <a href="historia.html">Historia</a>
+                  <a href="rectoria.html">Rectoría</a>
+                  <a href="calidadgestion.html">Calidad de la Gestión</a>
+                </div>
+
+                <button class="submenu-toggle">Oferta Academica ▸</button>
+                <div class="submenu">
+                  <a href="tecnicosuperior.html">Técnico Superior</a>
+                  <a href="educcontinua.html">Educación Continua</a>
+                </div>
+
+                <button class="submenu-toggle">Docentes ▸</button>
+                <div class="submenu">
+                  <a href="cafedigital.html">Café Digital</a>
+                  <a href="gestiondocente.html">Gestión Docente</a>
+                </div>
+
+                <a href="transparencia.html">Transparencia</a>
+                <a href="contactanos.html">Contáctanos</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+  </div>
+  <main>
+    <section class="hero-historia text-center">
+      <div class="container">
+        <h1 class="hero-historia-title">Historia</h1>
+        <p class="lead mt-4 w-75 mx-auto">
+          Conoce la evolución del Instituto Tecnológico de las Américas, desde
+          sus inicios hasta consolidarse como el pilar de la educación
+          tecnológica en la República Dominicana.
+        </p>
+      </div>
+    </section>
+    <section class="py-5 bg-light">
+      <div class="container text-center">
+        <div class="row justify-content-center">
+          <div class="col-md-10">
+            <div class="embed-responsive embed-responsive-16by9 shadow-lg rounded">
+              <video controls class="embed-responsive-item">
+                <source src="assets/video/Institucional ITLA 2024.url" alt="Video Institucional"/>                
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container my-5 timeline-wrapper">
+        <div class="timeline-line"></div>
+
+        <div class="row mb-5 pb-5 position-relative">
+          <div class="timeline-dot"></div>
+
+          <div class="col-md-4">
+            <div class="sticky-top timeline-sticky">
+              <div class="timeline-year">2000</div>
+            </div>
+          </div>
+
+          <div class="col-md-8">
+            <h2 class="timeline-title">Fundación</h2>
+            <p class="timeline-text">
+              El Instituto Tecnológico de Las Américas (ITLA) es una
+              institución técnica de estudios superiores, fundada en agosto
+              del año 2000 por el Estado dominicano mediante el Decreto
+              422-00. Nace con la visión estratégica de convertirse en el
+              único centro especializado en educación tecnológica en la
+              República Dominicana, impulsando la transformación digital y
+              formando el talento humano requerido para insertar al país en la
+              competitividad de la Sociedad de la Información global. Desde su
+              concepción en el Parque Cibernético de Santo Domingo, se perfiló
+              como el motor de la innovación educativa y tecnológica nacional,
+              abriendo las puertas a una nueva era de oportunidades para el
+              desarrollo profesional enfocado en la tecnología.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-5 pb-5 position-relative">
+          <div class="timeline-dot"></div>
+          <div class="col-md-4">
+            <div class="sticky-top timeline-sticky">
+              <div class="timeline-year">2006</div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <h2 class="timeline-title">Desarrollo Inicial</h2>
+            <p class="timeline-text">
+              En el año 2006, el ITLA da un paso fundamental en su evolución
+              al iniciar formalmente sus operaciones como institución de
+              educación superior, ofreciendo sus primeras carreras de nivel
+              Técnico Superior. Más adelante, hacia el 2008, la Fundación
+              Parque Cibernético de Santo Domingo (PCSD) asume su
+              administración, lo que consolida profundamente su estructura
+              institucional. Durante esta etapa crítica, el instituto logra
+              estandarizar sus procesos académicos y administrativos,
+              obteniendo prestigiosas certificaciones internacionales como la
+              norma ISO 9001, garantizando así una calidad académica y
+              operativa inigualable en el país y posicionándose como un
+              referente educativo a nivel regional.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-5 pb-5 position-relative">
+          <div class="timeline-dot"></div>
+          <div class="col-md-4">
+            <div class="sticky-top timeline-sticky">
+              <div class="timeline-year">2018</div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <h2 class="timeline-title">Expansión</h2>
+            <p class="timeline-text">
+              Impulsado por la excepcional tasa de empleabilidad de sus
+              egresados y la incesante demanda del sector productivo, el ITLA
+              inicia un ambicioso proceso de expansión territorial. Rompiendo
+              las barreras geográficas, la institución inaugura modernos
+              centros y recintos de extensión en provincias clave como
+              Santiago, San Francisco de Macorís, Sánchez Ramírez y Santo
+              Domingo Norte y Este. De forma paralela, la oferta formativa se
+              diversifica drásticamente para abarcar carreras de vanguardia,
+              democratizando el acceso a una educación técnica de primer nivel
+              para miles de jóvenes en toda la geografía nacional que antes no
+              tenían acceso a estas oportunidades.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-5 pb-5 position-relative">
+          <div class="timeline-dot"></div>
+          <div class="col-md-4">
+            <div class="sticky-top timeline-sticky">
+              <div class="timeline-year">Hoy</div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <h2 class="timeline-title">Actualidad</h2>
+            <p class="timeline-text">
+              En la actualidad, el ITLA mantiene un liderazgo indiscutible,
+              siendo la primera institución académica en recibir el Premio
+              Nacional a la Calidad del sector público. Bajo una visión de
+              mejora continua, expande su alcance mediante plataformas como
+              ITLAcademy e incorpora a su currículo disciplinas disruptivas
+              como Inteligencia Artificial, Ciencia de Datos y
+              Semiconductores. Con un firme compromiso hacia el futuro, la
+              institución trabaja arduamente en su transformación
+              institucional para elevar sus programas al rango de estudios
+              universitarios, consolidándose de manera definitiva como el eje
+              central del progreso tecnológico y la innovación dominicana.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section class="hero-historia text-center">
+    <div class="container">
+      <p class="lead mt-4 w-75 mx-auto">
+        El Itla es tu <strong>Oportunidad</strong> de impulsar tu historia al
+        <strong>MÁXIMO</strong>.
+      </p>
+    </div>
+  </section>
+  <hr>
+    <main>   
+        <section class="contact_section py-5">
+        <div class="container">
+            <div class="row mb-4">
+            <div class="col-12">
+                <h2 class="font-weight-bold" style="color: var(--primary);">Ponte en Contacto</h2>
+            </div>
+            </div>
+            <div class="row">
+            <div class="col-md-6">
+                <form action="">
+                <div class="contact_form-container">
+                    <div class="mb-3">
+                    <input type="text" class="form-control bg-light border-0 py-3" placeholder="Nombre">
+                    </div>
+                    <div class="mb-3">
+                    <input type="tel" class="form-control bg-light border-0 py-3" placeholder="Número de Teléfono">
+                    </div>
+                    <div class="mb-3">
+                    <input type="email" class="form-control bg-light border-0 py-3" placeholder="Email">
+                    </div>
+                    <div class="mb-4">
+                    <textarea class="form-control bg-light border-0 py-3" rows="4" placeholder="Mensaje"></textarea>
+                    </div>
+                    <div>
+                    <button type="submit" class="btn btn-primary px-5 py-2 font-weight-bold rounded-pill">Enviar</button>
+                    </div>
+                </div>
+                </form>
+            </div>
+            </div>
+        </div>
+        </section>
+    </main>
+    <aside class="info_section layout_padding-top text-white py-5 footer-bg">
+        <div class="container-fluid px-4 px-lg-5 mb-5">
+            <div class="info_logo-box mb-5 pb-3">
+                <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional" class="footer-logo">
+            </div>
+    
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Sobre el ITLA</h5>
+                    <p class="footer-text">
+                        El ITLA es una institución de educación superior en la República Dominicana especializada en tecnología, innovación y formación técnica avanzada. Su enfoque está en preparar profesionales altamente capacitados en áreas digitales y científicas, contribuyendo al desarrollo tecnológico del país.
+                    </p>
+                </div>
+                    
+                <div class="col-md-4 mb-4 text-center">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Oferta Académica</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                        <a href="tecnicosuperior.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Técnico Superior <span class="ml-1"></span>
+                        </a>
+                        </li>
+                        <li class="mb-3">
+                        <a href="educcontinua.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Educación Continua <span class="ml-1"></span>
+                        </a>
+                        </li>
+                    </ul> 
+                </div>
+                    
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Contacto</h5>
+                    <p class="footer-text mb-4">
+                        Las Américas Highway, Km. 27, La Caleta, Calle 27, 11606 <br>
+                        Ubicado en: Parque Cibernético Santo Domingo (PCSD)
+                    </p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.713139037774!2d-69.6626983!3d18.4513293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf7ff3f1653e37%3A0xc80c36909a523777!2sInstituto%20Tecnol%C3%B3gico%20de%20Las%20Am%C3%A9ricas%20(ITLA)!5e0!3m2!1ses-419!2sdo!4v1777301268373!5m2!1ses-419!2sdo" 
+                        class="w-100 rounded" 
+                        height="150" 
+                        style="border:0;" allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+                
+        <div class="container-fluid px-4 px-lg-5 border-top pt-4 footer-border">
+            <div class="social_container d-flex align-items-center">
+                <div class="social-box d-flex align-items-center">
+                    <a href="https://www.facebook.com/ITLARD/" target="_blank" aria-label="Síguenos en Facebook" class="redes-link">
+                        <img src="assets/img/Facebook_Logo.png" alt="Facebook" class="redes-img">
+                    </a>
+                    <a href="https://x.com/ITLARD" target="_blank" aria-label="Síguenos en Twitter" class="redes-link">
+                        <img src="assets/img/logo-x.png" alt="X" class="redes-img">
+                    </a>
+                    <a href="https://do.linkedin.com/school/itla/" target="_blank" aria-label="Síguenos en Linkedin" class="redes-link">
+                        <img src="assets/img/LinkedIn_icon.png" alt="LinkedIn" class="redes-img">
+                    </a>
+                    <a href="https://www.instagram.com/itlard/" target="_blank" aria-label="Síguenos en Instagram" class="redes-link">
+                        <img src="assets/img/instagram-logo.png" alt="instagram" class="redes-img">
+                    </a>
+                    <a href="https://www.youtube.com/@ITLARD" target="_blank" aria-label="Síguenos en YouTube" class="redes-link">
+                        <img src="assets/img/YouTube-logo.png" alt="YouTube" class="redes-img">
+                    </a>
+                    <a href="https://www.tiktok.com/@itlard/" target="_blank" aria-label="Síguenos en TikTok" class="redes-link">
+                        <img src="assets/img/logo-tiktok.png" alt="TikTok" class="redes-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <footer class="container-fluid footer_section footer-bg">
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="estetica/efectos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+        const nav = document.getElementById("navegacion");
+
+        function openNav() { /*Esto usa javascript para abrir y cerrar el menu de navegacion de mi pagina*/
+        nav.classList.toggle("show");
+        }
+
+        document.querySelectorAll(".submenu-toggle").forEach(btn => { <!--Este me colabora con los submenus-->
+        btn.addEventListener("click", function () {
+
+            const submenu = this.nextElementSibling;
+
+            document.querySelectorAll(".submenu").forEach(s => {
+            if (s !== submenu) s.classList.remove("show");
+            });
+
+            document.querySelectorAll(".submenu-toggle").forEach(b => {
+            if (b !== this) b.classList.remove("active");
+            });
+
+            submenu.classList.toggle("show"); /*Se supone que esto me ayudara a activar y desactivar los botones*/
+            this.classList.toggle("active");
+        });
+        });
+  </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no"/> <!--Esto hace que mi pagina sea respondiva, osea, que se adapte a dispositivos moviles y pc-->
+    <title>Instituto Tecnológico de las Américas ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <<link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="hero_area"> <!--Es mi contenedor para el banner y el menu principal-->
+      <header class="header_section"> <!--Para la cabecera de la pagina-->
+        <div class="container-fluid h-100 px-0">
+          <nav class="navbar navbar-expand-lg align-items-center custom_nav-container navbar-dark" style="background-color: #002870"> <!--Esto es para el navegador de mi barra superior-->
+
+            <a class="navbar-brand" href="index.html"> <!--Aqui se guarda el logo de la pagina-->
+              <span>
+                <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional"/>
+              </span>
+            </a>
+
+            <div class="navbar-collapse d-flex align-items-center">
+              <div class="custom_menu-btn ms-auto">
+                <button onclick="openNav()"> <!--Este es el boton de navegacion-->
+                  <span class="s-1"></span> <!--Rayita numero 1-->
+                  <span class="s-2"></span> <!--Rayita numero 2-->
+                  <span class="s-3"></span> <!--Rayita numero 3-->
+                </button>
+              </div>
+
+              <div id="navegacion" class="overlay"> <!--Esto es lo que hace que se me abra una ventanita nueva con mi menu-->
+                <div class="overlay-content">
+                  <a href="index.html">Inicio</a>
+
+                  <button class="submenu-toggle">Sobre ITLA ▸</button>
+                  <div class="submenu">
+                    <a href="quienessomos.html">Quines Somos</a>
+                    <a href="historia.html">Historia</a>
+                    <a href="rectoria.html">Rectoría</a>
+                    <a href="calidadgestion.html">Calidad de la Gestión</a>
+                  </div>
+
+                  <button class="submenu-toggle">Oferta Academica ▸</button>
+                  <div class="submenu">
+                    <a href="tecnicosuperior.html">Técnico Superior</a>
+                    <a href="educcontinua.html">Educación Continua</a>
+                  </div>
+
+                  <button class="submenu-toggle">Docentes ▸</button>
+                  <div class="submenu">
+                    <a href="cafedigital.html">Café Digital</a>
+                    <a href="gestiondocente.html">Gestión Docente</a>
+                  </div>
+
+                  <a href="transparencia.html">Transparencia</a>
+                  <a href="contactanos.html">Contáctanos</a>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+    </div>
+    <main>
+      <section class="hero-historia text-center">
+        <div class="container">
+          <h1 class="hero-historia-title">Calidad de la Gestión</h1>
+        </div>
+      </section>
+    </main>
+    <aside class="info_section layout_padding-top text-white py-5 footer-bg">
+        <div class="container mb-5">
+            <div class="info_logo-box mb-5 pb-3">
+                <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional" class="footer-logo">
+            </div>
+    
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Sobre el ITLA</h5>
+                    <p class="footer-text">
+                        El ITLA es una institución de educación superior en la República Dominicana especializada en tecnología, innovación y formación técnica avanzada. Su enfoque está en preparar profesionales altamente capacitados en áreas digitales y científicas, contribuyendo al desarrollo tecnológico del país.
+                    </p>
+                </div>
+                    
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Oferta Académica</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                        <a href="tecnicosuperior.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Técnico Superior <span class="ml-1">↗</span>
+                        </a>
+                        </li>
+                        <li class="mb-3">
+                        <a href="educcontinua.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Educación Continua <span class="ml-1">↗</span>
+                        </a>
+                        </li>
+                    </ul> 
+                </div>
+                    
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Contacto</h5>
+                    <p class="footer-text mb-4">
+                        Las Américas Highway, Km. 27, La Caleta, Calle 27, 11606 <br>
+                        Ubicado en: Parque Cibernético Santo Domingo (PCSD)
+                    </p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.713139037774!2d-69.6626983!3d18.4513293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf7ff3f1653e37%3A0xc80c36909a523777!2sInstituto%20Tecnol%C3%B3gico%20de%20Las%20Am%C3%A9ricas%20(ITLA)!5e0!3m2!1ses-419!2sdo!4v1777301268373!5m2!1ses-419!2sdo" 
+                        class="w-100 rounded" 
+                        height="150" 
+                        style="border:0;" allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+                
+        <div class="container border-top pt-4 footer-border">
+            <div class="social_container d-flex align-items-center">
+                <div class="social-box d-flex align-items-center">
+                    <a href="https://www.facebook.com/ITLARD/" target="_blank" aria-label="Síguenos en Facebook" class="redes-link">
+                        <img src="assets/img/Facebook_Logo.png" alt="Facebook" class="redes-img">
+                    </a>
+                    <a href="https://x.com/ITLARD" target="_blank" aria-label="Síguenos en Twitter" class="redes-link">
+                        <img src="assets/img/logo-x.png" alt="X" class="redes-img">
+                    </a>
+                    <a href="https://do.linkedin.com/school/itla/" target="_blank" aria-label="Síguenos en Linkedin" class="redes-link">
+                        <img src="assets/img/LinkedIn_icon.png" alt="LinkedIn" class="redes-img">
+                    </a>
+                    <a href="https://www.instagram.com/itlard/" target="_blank" aria-label="Síguenos en Instagram" class="redes-link">
+                        <img src="assets/img/instagram-logo.png" alt="instagram" class="redes-img">
+                    </a>
+                    <a href="https://www.youtube.com/@ITLARD" target="_blank" aria-label="Síguenos en YouTube" class="redes-link">
+                        <img src="assets/img/YouTube-logo.png" alt="YouTube" class="redes-img">
+                    </a>
+                    <a href="https://www.tiktok.com/@itlard/" target="_blank" aria-label="Síguenos en TikTok" class="redes-link">
+                        <img src="assets/img/logo-tiktok.png" alt="TikTok" class="redes-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <footer class="container-fluid footer_section footer-bg">
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="estetica/efectos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const nav = document.getElementById("navegacion");
+
+        function openNav() { /*Esto usa javascript para abrir y cerrar el menu de navegacion de mi pagina*/
+        nav.classList.toggle("show");
+        }
+
+        document.querySelectorAll(".submenu-toggle").forEach(btn => { <!--Este me colabora con los submenus-->
+        btn.addEventListener("click", function () {
+
+            const submenu = this.nextElementSibling;
+
+            document.querySelectorAll(".submenu").forEach(s => {
+            if (s !== submenu) s.classList.remove("show");
+            });
+
+            document.querySelectorAll(".submenu-toggle").forEach(b => {
+            if (b !== this) b.classList.remove("active");
+            });
+
+            submenu.classList.toggle("show"); /*Se supone que esto me ayudara a activar y desactivar los botones*/
+            this.classList.toggle("active");
+        });
+        });
+    </script>
+</body>
+</html>

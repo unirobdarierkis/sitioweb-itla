@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no"/> <!--Esto hace que mi pagina sea respondiva, osea, que se adapte a dispositivos moviles y pc-->
+    <title>Instituto Tecnológico de las Américas ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="hero_area"> <!--Es mi contenedor para el banner y el menu principal-->
+      <header class="header_section"> <!--Para la cabecera de la pagina-->
+        <div class="container-fluid h-100 px-0">
+          <nav class="navbar navbar-expand-lg align-items-center custom_nav-container navbar-dark" style="background-color: #002870"> <!--Esto es para el navegador de mi barra superior-->
+
+            <a class="navbar-brand" href="index.html"> <!--Aqui se guarda el logo de la pagina-->
+              <span>
+                <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional"/>
+              </span>
+            </a>
+
+            <div class="navbar-collapse d-flex align-items-center">
+              <div class="custom_menu-btn ms-auto">
+                <button onclick="openNav()"> <!--Este es el boton de navegacion-->
+                  <span class="s-1"></span> <!--Rayita numero 1-->
+                  <span class="s-2"></span> <!--Rayita numero 2-->
+                  <span class="s-3"></span> <!--Rayita numero 3-->
+                </button>
+              </div>
+
+              <div id="navegacion" class="overlay"> <!--Esto es lo que hace que se me abra una ventanita nueva con mi menu-->
+                <div class="overlay-content">
+                  <a href="index.html">Inicio</a>
+
+                  <button class="submenu-toggle">Sobre ITLA ▸</button>
+                  <div class="submenu">
+                    <a href="quienessomos.html">Quines Somos</a>
+                    <a href="historia.html">Historia</a>
+                    <a href="rectoria.html">Rectoría</a>
+                    <a href="calidadgestion.html">Calidad de la Gestión</a>
+                  </div>
+
+                  <button class="submenu-toggle">Oferta Academica ▸</button>
+                  <div class="submenu">
+                    <a href="tecnicosuperior.html">Técnico Superior</a>
+                    <a href="educcontinua.html">Educación Continua</a>
+                  </div>
+
+                  <button class="submenu-toggle">Docentes ▸</button>
+                  <div class="submenu">
+                    <a href="cafedigital.html">Café Digital</a>
+                    <a href="gestiondocente.html">Gestión Docente</a>
+                  </div>
+
+                  <a href="transparencia.html">Transparencia</a>
+                  <a href="contactanos.html">Contáctanos</a>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+    </div>
+    <main>
+      <section class="hero-historia text-center">
+        <div class="container">
+          <h1 class="hero-historia-title">Contacto</h1>
+        </div>
+      </section>
+    </main>
+    <section class="container my-5">
+        <h2 class="mb-4">Académicos</h2>
+
+        <div class="row g-4"> <!--Grids con la informacion de contacto-->
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Tecnología Educativa</h5>
+                        <p>
+                            <a href="dte@itla.edu.do">dte@itla.edu.do</a><br>
+                            318, 319
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Excelencia en Ciencias Básicas y Humanidades</h5>
+                        <p>
+                            <a href="cienciasbasicas@itla.edu.do">cienciasbasicas@itla.edu.do</a><br>
+                            <a href="Loneil@itla.edu.do">Loneil@itla.edu.do</a><br>
+                            301
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Egresados</h5>
+                        <p>
+                            <a href="egresados@itla.edu.do">egresados@itla.edu.do</a><br>
+                            260
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Excelencia de Redes</h5>
+                        <p>
+                            <a href="redesyseguridad@itla.edu.do">redesyseguridad@itla.edu.do<br>
+                            <a href="vrymer@itla.edu.do">vrymer@itla.edu.do</a><br>
+                            236
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Excelencia de Software</h5>
+                        <p>
+                            <a href="software@itla.edu.do">software@itla.edu.do</a><br>
+                            <a href="Fgenao@itla.edu.do">Fgenao@itla.edu.do</a><br>
+                            305
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Excelencia Multimedia</h5>
+                        <p>
+                            <a href="centromultimedia@itla.edu.do">centromultimedia@itla.edu.do</a><br>
+                            <a href="wolmos@itla.edu.do">wolmos@itla.edu.do</a><br>
+                            212
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Excelencia Mecatrónica</h5>
+                        <p>
+                            <a href="Mecatronica@itla.edu.do">Mecatronica@itla.edu.do</a><br>
+                            <a href="ejrodriguez@itla.edu.do">ejrodriguez@itla.edu.do</a><br>
+                            <a href="nvasquez@itla.edu.do">nvasquez@itla.edu.do</a><br>
+                            299
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Educación Permanente</h5>
+                        <p>
+                            <a href="educacontinua@itla.edu.do">educacontinua@itla.edu.do</a><br>
+                            273, 317
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Depto. Gestión y Desarrollo Docente</h5>
+                        <p>
+                            <a href="gestiondocente@itla.edu.do">gestiondocente@itla.edu.do</a><br/>
+                            216, 352
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Residencia Académica</h5>
+                        <p>
+                            <a href="residencias@itla.edu.do">residencias@itla.edu.do</a><br>
+                            268
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Escuela de Cine</h5>
+                        <p>
+                            809-738-3114
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Programas de Extensión</h5>
+                        <p>
+                            <a href="extension@itla.edu.do">extension@itla.edu.do</a><br>
+                            240, 310
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Centro de Certificaciones Internacionales</h5>
+                        <p>
+                            <a href="cci@itla.edu.do">cci@itla.edu.do</a><br>
+                            <a href="ymetz@itla.edu.do">ymetz@itla.edu.do</a><br>
+                            258
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Escuela de Idiomas</h5>
+                        <p>
+                            <a href="ILS@itla.edu.do">ILS@itla.edu.do</a><br>
+                            <a href="smartinez@itla.edu.do">smartinez@itla.edu.do</a><br>
+                            246
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Book Shop</h5>
+                        <p>
+                            <a href="ccopiado@itla.edu.do">ccopiado@itla.edu.do</a><br>
+                            343
+                        </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="container my-5">
+        <h2 class="mb-4">Administrativo</h2>
+
+        <div class="row g-4"> <!--Grids con la informacion de contacto-->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Admisiones </h5>
+                        <p>
+                            <a href="Admisiones@itla.edu.do">Admisiones@itla.edu.do</a><br>
+                            321, 379
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Asistencia Financiera (Becas)</h5>
+                        <p>
+                            <a href="asistenciafinanciera@itla.edu.do">asistenciafinanciera@itla.edu.do</a><br>
+                            307, 373
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Caja</h5>
+                        <p>
+                            <a href="caja@itla.edu.do">caja@itla.edu.do</a><br>
+                            313
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Compras</h5>
+                        <p>
+                            224, 385, 386
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Cuentas por cobrar</h5>
+                        <p>
+                            <a href="cobros@itla.edu.do">cobros@itla.edu.do</a><br>
+                            270
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Cuentas por pagar</h5>
+                        <p>
+                            <a href="caja@itla.edu.do">caja@itla.edu.do</a><br>
+                            247
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Oficina de Acceso a la Información</h5>
+                        <p>
+                            <a href="oai@itla.edu.do">oai@itla.edu.do</a><br>
+                            249
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Registro</h5>
+                        <p>
+                            <a href="registro@itla.edu.do">registro@itla.edu.do</a><br>
+                            314
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Software Factory</h5>
+                        <p>
+                            <a href="softfactory@itla.edu.do">softfactory@itla.edu.do</a><br>
+                            <a href="softwarefactory@itla.edu.do">softwarefactory@itla.edu.do</a><br>
+                            233
+                        </p>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="container my-5">
+        <h2 class="mb-4">Gerenciales</h2>
+
+        <div class="row g-4"> <!--Grids con la informacion de contacto-->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Comunicaciones</h5>
+                        <p>
+                            <a href="comunicaciones@itla.edu.do">comunicaciones@itla.edu.do</a><br>
+                            329
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Programas de Extensión</h5>
+                        <p>
+                            <a href="extension@itla.edu.do">extension@itla.edu.do</a><br>
+                            240, 308, 310
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Finanzas</h5>
+                        <p>
+                            <a href="finanzas@itla.edu.do">finanzas@itla.edu.do</a><br>
+                            248
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Gestión de Calidad</h5>
+                        <p>
+                            <a href="calidad@itla.edu.do">calidad@itla.edu.do</a><br>
+                            257
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento Legal</h5>
+                        <p>
+                            325, 230
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Operaciones</h5>
+                        <p>
+                            <a href="Operaciones@itla.edu.do">Operaciones@itla.edu.do</a><br>
+                            223
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Recursos Humanos</h5>
+                        <p>
+                            <a href="oai@itla.edu.do">oai@itla.edu.do</a><br>
+                            244
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Departamento de Planificación y Desarrollo</h5>
+                        <p>
+                            <a href="registro@itla.edu.do">registro@itla.edu.do</a><br>
+                            238
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Vicerrectoría Académica</h5>
+                        <p>
+                            <a href="academicos@itla.edu.do">academicos@itla.edu.do</a><br>
+                            241
+                        </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Dirección de Planificación y Desarrollo</h5>
+                        <p>
+                            <a href="softfactory@itla.edu.do">softfactory@itla.edu.do</a><br>
+                            <a href="softwarefactory@itla.edu.do">softwarefactory@itla.edu.do</a><br>
+                            238
+                        </p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <h5>Vicerrectoría de Extensión y Desarrollo Social</h5>
+                        <p>
+                            <a href="softfactory@itla.edu.do">softfactory@itla.edu.do</a><br>
+                            <a href="softwarefactory@itla.edu.do">softwarefactory@itla.edu.do</a><br>
+                            209
+                        </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <main>   
+        <section class="contact_section py-5">
+        <div class="container">
+            <div class="row mb-4">
+            <div class="col-12">
+                <h2 class="font-weight-bold" style="color: var(--primary);">Ponte en Contacto</h2>
+            </div>
+            </div>
+            <div class="row">
+            <div class="col-md-6">
+                <form action="">
+                <div class="contact_form-container">
+                    <div class="mb-3">
+                    <input type="text" class="form-control bg-light border-0 py-3" placeholder="Nombre">
+                    </div>
+                    <div class="mb-3">
+                    <input type="tel" class="form-control bg-light border-0 py-3" placeholder="Número de Teléfono">
+                    </div>
+                    <div class="mb-3">
+                    <input type="email" class="form-control bg-light border-0 py-3" placeholder="Email">
+                    </div>
+                    <div class="mb-4">
+                    <textarea class="form-control bg-light border-0 py-3" rows="4" placeholder="Mensaje"></textarea>
+                    </div>
+                    <div>
+                    <button type="submit" class="btn btn-primary px-5 py-2 font-weight-bold rounded-pill">Enviar</button>
+                    </div>
+                </div>
+                </form>
+            </div>
+            </div>
+        </div>
+        </section>
+    </main>
+    <aside class="info_section layout_padding-top text-white py-5 footer-bg">
+        <div class="container-fluid px-4 px-lg-5 mb-5">
+            <div class="info_logo-box mb-5 pb-3">
+                <img src="assets/img/logo-itla-blanco.png" alt="Logo Institucional" class="footer-logo">
+            </div>
+    
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Sobre el ITLA</h5>
+                    <p class="footer-text">
+                        El ITLA es una institución de educación superior en la República Dominicana especializada en tecnología, innovación y formación técnica avanzada. Su enfoque está en preparar profesionales altamente capacitados en áreas digitales y científicas, contribuyendo al desarrollo tecnológico del país.
+                    </p>
+                </div>
+                    
+                <div class="col-md-4 mb-4 text-center">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Oferta Académica</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                        <a href="tecnicosuperior.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Técnico Superior <span class="ml-1"></span>
+                        </a>
+                        </li>
+                        <li class="mb-3">
+                        <a href="educcontinua.html" class="text-white font-weight-bold text-decoration-none footer-link text-uppercase">
+                            Educación Continua <span class="ml-1"></span>
+                        </a>
+                        </li>
+                    </ul> 
+                </div>
+                    
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase font-weight-bold mb-4 footer-heading">Contacto</h5>
+                    <p class="footer-text mb-4">
+                        Las Américas Highway, Km. 27, La Caleta, Calle 27, 11606 <br>
+                        Ubicado en: Parque Cibernético Santo Domingo (PCSD)
+                    </p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.713139037774!2d-69.6626983!3d18.4513293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf7ff3f1653e37%3A0xc80c36909a523777!2sInstituto%20Tecnol%C3%B3gico%20de%20Las%20Am%C3%A9ricas%20(ITLA)!5e0!3m2!1ses-419!2sdo!4v1777301268373!5m2!1ses-419!2sdo" 
+                        class="w-100 rounded" 
+                        height="150" 
+                        style="border:0;" allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+                
+        <div class="container-fluid px-4 px-lg-5 border-top pt-4 footer-border">
+            <div class="social_container d-flex align-items-center">
+                <div class="social-box d-flex align-items-center">
+                    <a href="https://www.facebook.com/ITLARD/" target="_blank" aria-label="Síguenos en Facebook" class="redes-link">
+                        <img src="assets/img/Facebook_Logo.png" alt="Facebook" class="redes-img">
+                    </a>
+                    <a href="https://x.com/ITLARD" target="_blank" aria-label="Síguenos en Twitter" class="redes-link">
+                        <img src="assets/img/logo-x.png" alt="X" class="redes-img">
+                    </a>
+                    <a href="https://do.linkedin.com/school/itla/" target="_blank" aria-label="Síguenos en Linkedin" class="redes-link">
+                        <img src="assets/img/LinkedIn_icon.png" alt="LinkedIn" class="redes-img">
+                    </a>
+                    <a href="https://www.instagram.com/itlard/" target="_blank" aria-label="Síguenos en Instagram" class="redes-link">
+                        <img src="assets/img/instagram-logo.png" alt="instagram" class="redes-img">
+                    </a>
+                    <a href="https://www.youtube.com/@ITLARD" target="_blank" aria-label="Síguenos en YouTube" class="redes-link">
+                        <img src="assets/img/YouTube-logo.png" alt="YouTube" class="redes-img">
+                    </a>
+                    <a href="https://www.tiktok.com/@itlard/" target="_blank" aria-label="Síguenos en TikTok" class="redes-link">
+                        <img src="assets/img/logo-tiktok.png" alt="TikTok" class="redes-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <footer class="container-fluid footer_section footer-bg">
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="estetica/efectos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const nav = document.getElementById("navegacion");
+
+        function openNav() { /*Esto usa javascript para abrir y cerrar el menu de navegacion de mi pagina*/
+        nav.classList.toggle("show");
+        }
+
+        document.querySelectorAll(".submenu-toggle").forEach(btn => { <!--Este me colabora con los submenus-->
+        btn.addEventListener("click", function () {
+
+            const submenu = this.nextElementSibling;
+
+            document.querySelectorAll(".submenu").forEach(s => {
+            if (s !== submenu) s.classList.remove("show");
+            });
+
+            document.querySelectorAll(".submenu-toggle").forEach(b => {
+            if (b !== this) b.classList.remove("active");
+            });
+
+            submenu.classList.toggle("show"); /*Se supone que esto me ayudara a activar y desactivar los botones*/
+            this.classList.toggle("active");
+        });
+        });
+    </script>
+</body>
+</html>
